@@ -2,15 +2,15 @@ Eco Expedition Pinball Game Wiki
 Welcome to the Eco Expedition Pinball Game project! This game transforms the classic pinball experience into an educational adventure promoting ecological awareness.
 
 Table of Contents
-[Introduction](https://chat.openai.com/c/726d8c4f-1339-4ce4-b7a9-7923557dfc2a#introduction)
-[Gameplay Mechanics](https://chat.openai.com/c/726d8c4f-1339-4ce4-b7a9-7923557dfc2a#gameplay-mechanics)
-[Aesthetic and Structure](https://chat.openai.com/c/726d8c4f-1339-4ce4-b7a9-7923557dfc2a#aesthetic-and-structure)
-[Interactivity and Tech Integration](https://chat.openai.com/c/726d8c4f-1339-4ce4-b7a9-7923557dfc2a#interactivity-and-tech-integration)
-[Educational and Community Aspect](https://chat.openai.com/c/726d8c4f-1339-4ce4-b7a9-7923557dfc2a#educational-and-community-aspect)
-[Development Journey](https://chat.openai.com/c/726d8c4f-1339-4ce4-b7a9-7923557dfc2a#development-journey)
-[Resources](https://chat.openai.com/c/726d8c4f-1339-4ce4-b7a9-7923557dfc2a#resources)
-[Contributing](https://chat.openai.com/c/726d8c4f-1339-4ce4-b7a9-7923557dfc2a#contributing)
-[Credits](https://chat.openai.com/c/726d8c4f-1339-4ce4-b7a9-7923557dfc2a#credits)
+1. [Introduction](https://chat.openai.com/c/726d8c4f-1339-4ce4-b7a9-7923557dfc2a#introduction)
+2. [Gameplay Mechanics](https://chat.openai.com/c/726d8c4f-1339-4ce4-b7a9-7923557dfc2a#gameplay-mechanics)
+3. [Aesthetic and Structure](https://chat.openai.com/c/726d8c4f-1339-4ce4-b7a9-7923557dfc2a#aesthetic-and-structure)
+4. [Interactivity and Tech Integration](https://chat.openai.com/c/726d8c4f-1339-4ce4-b7a9-7923557dfc2a#interactivity-and-tech-integration)
+5. [Educational and Community Aspect](https://chat.openai.com/c/726d8c4f-1339-4ce4-b7a9-7923557dfc2a#educational-and-community-aspect)
+6. [Development Journey](https://chat.openai.com/c/726d8c4f-1339-4ce4-b7a9-7923557dfc2a#development-journey)
+7. [Resources](https://chat.openai.com/c/726d8c4f-1339-4ce4-b7a9-7923557dfc2a#resources)
+8. [Contributing](https://chat.openai.com/c/726d8c4f-1339-4ce4-b7a9-7923557dfc2a#contributing)
+9. [Credits](https://chat.openai.com/c/726d8c4f-1339-4ce4-b7a9-7923557dfc2a#credits)
 Introduction
 Eco Expedition is an embedded system project that modifies a cardboard PinBox 3000 into an electrified game with pinball-like qualities. The theme of this game revolves around global exploration and environmental conservation.
 
