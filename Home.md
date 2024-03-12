@@ -11,6 +11,7 @@ Table of Contents
 7. [Resources](https://chat.openai.com/c/726d8c4f-1339-4ce4-b7a9-7923557dfc2a#resources)
 8. [Contributing](https://chat.openai.com/c/726d8c4f-1339-4ce4-b7a9-7923557dfc2a#contributing)
 9. [Credits](https://chat.openai.com/c/726d8c4f-1339-4ce4-b7a9-7923557dfc2a#credits)
+
 Introduction
 Eco Expedition is an embedded system project that modifies a cardboard PinBox 3000 into an electrified game with pinball-like qualities. The theme of this game revolves around global exploration and environmental conservation.
 
