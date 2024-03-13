@@ -28,7 +28,7 @@ Eco Expedition is an embedded system project that modifies a cardboard PinBox 30
 The game boasts an earth-centric design, featuring biomes and landscapes that reflect real-world geography and environmental issues. It encourages players to make eco-friendly choices.
 
 ## Interactivity and Tech Integration
-Incorporates technology such as RFID tracking, Wi-Fi connectivity for online leaderboards, and an Arduino or Raspberry Pi to control game mechanics.
+Incorporates technology such as RFID tracking, Wi-Fi connectivity for online leaderboards, and an Arduino to control game mechanics.
 
 ## Educational and Community Aspect
 A core component is its educational value, providing players with facts about ecology and conservation with each interaction within the game.
