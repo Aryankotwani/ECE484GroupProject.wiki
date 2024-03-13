@@ -34,7 +34,43 @@ Roles were assigned based on each member's expertise in design, development, and
 ## Acknowledgments
 Thanks to our advisors, peer contributors, and the online community.
 
-## References
-Consulted literature and online resources for technical guidance.
+## Schedule
+Project Planning and Conceptualization (Week 1-2)
+
+Brainstorming session
+Finalizing project scope
+Resource allocation
+Design Phase (Week 3-4)
+
+Designing the playfield layout
+Selection and procurement of sensors and microcontrollers
+Initial sketches and CAD designs for mechanical modifications
+Development Phase I - Mechanical Setup (Week 5-6)
+
+Building or modifying the cardboard PinBox 3000
+Installing mechanical components (flippers, plunger)
+Development Phase II - Electronic Integration (Week 7-8)
+
+Integrating sensors for scoring detection
+Setting up the microcontroller and programming basic game logic
+Developing the scoring system and feedback loops
+Testing and Iteration (Week 9-10)
+
+Initial testing of mechanical and electronic systems
+Debugging and iterative improvements based on test results
+Playtesting with potential users and gathering feedback
+Finalization and Refinement (Week 11-12)
+
+Implementing feedback from playtesting
+Final adjustments to game logic and scoring algorithms
+Aesthetic enhancements and branding
+Preparation for Demonstration (Week 13)
+
+Final testing and quality assurance
+Preparing presentation materials and demo setup
+Demonstration and Evaluation (Week 14)
+
+Presenting the project to class, instructors, and potentially external guests
+Gathering final feedback and evaluations
 
 
