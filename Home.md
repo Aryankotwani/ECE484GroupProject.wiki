@@ -38,15 +38,19 @@ Thanks to our advisors, peer contributors, and the online community.
 Week 1-2: Planning & Design
 
 Define the project, assign roles, and collect materials.
+
 Week 3-4: Prototype Development
 
 Build the cardboard structure and start on the electronic integration.
+
 Week 5-6: Software Development & Initial Testing
 
 Develop scoring logic, integrate sensors, and conduct initial tests.
+
 Week 7: Refinement & Playtesting
 
 Refine based on feedback and perform extensive playtesting.
+
 Week 8: Finalization & Documentation
 
 Final adjustments, prepare presentation, and document the project.
