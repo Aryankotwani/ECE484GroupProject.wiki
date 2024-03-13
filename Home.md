@@ -35,42 +35,20 @@ Roles were assigned based on each member's expertise in design, development, and
 Thanks to our advisors, peer contributors, and the online community.
 
 ## Schedule
-Project Planning and Conceptualization (Week 1-2)
+Week 1-2: Planning & Design
 
-Brainstorming session
-Finalizing project scope
-Resource allocation
-Design Phase (Week 3-4)
+Define the project, assign roles, and collect materials.
+Week 3-4: Prototype Development
 
-Designing the playfield layout
-Selection and procurement of sensors and microcontrollers
-Initial sketches and CAD designs for mechanical modifications
-Development Phase I - Mechanical Setup (Week 5-6)
+Build the cardboard structure and start on the electronic integration.
+Week 5-6: Software Development & Initial Testing
 
-Building or modifying the cardboard PinBox 3000
-Installing mechanical components (flippers, plunger)
-Development Phase II - Electronic Integration (Week 7-8)
+Develop scoring logic, integrate sensors, and conduct initial tests.
+Week 7: Refinement & Playtesting
 
-Integrating sensors for scoring detection
-Setting up the microcontroller and programming basic game logic
-Developing the scoring system and feedback loops
-Testing and Iteration (Week 9-10)
+Refine based on feedback and perform extensive playtesting.
+Week 8: Finalization & Documentation
 
-Initial testing of mechanical and electronic systems
-Debugging and iterative improvements based on test results
-Playtesting with potential users and gathering feedback
-Finalization and Refinement (Week 11-12)
-
-Implementing feedback from playtesting
-Final adjustments to game logic and scoring algorithms
-Aesthetic enhancements and branding
-Preparation for Demonstration (Week 13)
-
-Final testing and quality assurance
-Preparing presentation materials and demo setup
-Demonstration and Evaluation (Week 14)
-
-Presenting the project to class, instructors, and potentially external guests
-Gathering final feedback and evaluations
+Final adjustments, prepare presentation, and document the project.
 
 
