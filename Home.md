@@ -1,48 +1,34 @@
-# Eco Expedition Pinball Game Wiki
+Introduction
+This project merges the excitement of basketball with the classic gameplay of pinball, introducing a dynamic arcade experience. It aims to offer both entertainment and a touch of competition, engaging players in a unique sports-themed challenge.
 
-Welcome to the Eco Expedition Pinball Game project! This game transforms the classic pinball experience into an educational adventure promoting ecological awareness.
+Project Objectives
+Our goal was to design an engaging, reliable game that incorporates basketball scoring into pinball mechanics. We focused on intuitive gameplay, durability, and incorporating electronic scoring to mimic basketball's dynamic nature.
 
-## Table of Contents
-- [Introduction](#introduction)
-- [Gameplay Mechanics](#gameplay-mechanics)
-- [Aesthetic and Structure](#aesthetic-and-structure)
-- [Interactivity and Tech Integration](#interactivity-and-tech-integration)
-- [Educational and Community Aspect](#educational-and-community-aspect)
-- [Development Journey](#development-journey)
-- [Resources](#resources)
-- [Contributing](#contributing)
-- [Credits](#credits)
+Design and Development
+Concept Design: Initial designs were brainstormed to incorporate basketball elements seamlessly with pinball aesthetics.
+Embedded System Integration: We integrated Arduino microcontrollers for game logic and sensor processing.
+Scoring Mechanism: Utilized infrared sensors to detect successful shots, emulating basketball scoring rules.
+Technology Stack
+Microcontrollers: Arduino UNO used for its versatility and ease of programming.
+Sensors: Infrared sensors placed strategically to detect ball passage.
+Score Display: LED displays show scores, updated in real-time via microcontroller output.
+Challenges and Solutions
+Key challenges included sensor accuracy and ensuring real-time score updates. Solutions involved calibrating sensor sensitivity and optimizing code for swift data processing.
 
-## Introduction
-Eco Expedition is an embedded system project that modifies a cardboard PinBox 3000 into an electrified game with pinball-like qualities. The theme of this game revolves around global exploration and environmental conservation.
+Playtesting and Feedback
+Playtesting highlighted the need for clearer scoring rules and adjustments for sensor placements, leading to iterative design improvements.
 
-## Gameplay Mechanics
-### Starting Point
-- **Base Camp**: The plunger's release simulates the start of an eco-friendly expedition.
-### Playfield
-- **Continents & Obstacles**: Themed sections represent ecological challenges faced across the globe.
-### Flippers
-- **Action Buttons**: Designed as solar panels, emphasizing renewable energy.
+Future Improvements
+Suggestions for future iterations include wireless score tracking, multiplayer modes, and enhanced sound effects for an immersive experience.
 
-## Aesthetic and Structure
-The game boasts an earth-centric design, featuring biomes and landscapes that reflect real-world geography and environmental issues. It encourages players to make eco-friendly choices.
+Team Contributions
+Team members contributed across design, development, and testing phases, with roles aligned with each member's expertise.
 
-## Interactivity and Tech Integration
-Incorporates technology such as RFID tracking, Wi-Fi connectivity for online leaderboards, and an Arduino to control game mechanics.
+Acknowledgments
+Thanks to our advisors, peer contributors, and online communities for invaluable feedback and support.
 
-## Educational and Community Aspect
-A core component is its educational value, providing players with facts about ecology and conservation with each interaction within the game.
+References
+Relevant literature, coding tutorials, and hardware manuals were consulted to inform design choices and technical implementations.
 
-## Development Journey
-Here we'll document our development process, from initial brainstorming to the final product. We'll include timelines, cost analyses, and challenges faced.
-
-## Resources
-- **Design Files**: Access to all our schematics, code, and design documents.
-- **Materials List**: A detailed list of all materials used to build the Eco Expedition.
-  
-## Contributing
-We welcome contributions! If you're interested in improving Eco Expedition, here's how you can help.
-
-## Credits
-Acknowledgements to the team members, contributors, and anyone else who has helped bring Eco Expedition to life.
+This summary provides a foundation for the wiki page, which can be expanded with detailed descriptions, technical specifics, and multimedia elements as the project progresses.
 
